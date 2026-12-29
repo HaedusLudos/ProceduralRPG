@@ -1,0 +1,7 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Games",
+  "Description": "A seeded single-player role-playing game prototype.",
+  "Modules": [{ "Name": "ProceduralRPG", "Type": "Runtime", "LoadingPhase": "Default" }]
+}
